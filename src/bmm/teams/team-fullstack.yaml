@@ -8,5 +8,6 @@ agents:
   - architect
   - pm
   - sm
+  - techno-functional-consultant
   - ux-designer
 party: "./default-party.csv"

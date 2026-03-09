@@ -33,6 +33,11 @@ sm.agent.yaml:
   type: agent
   description: "Scrum Master for sprint planning, story preparation, and agile ceremonies"
 
+techno-functional-consultant.agent.yaml:
+  canonicalId: bmad-techno-functional-consultant
+  type: agent
+  description: "Techno-Functional Consultant for requirements translation, gap analysis, and bridging functional and technical teams"
+
 ux-designer.agent.yaml:
   canonicalId: bmad-ux-designer
   type: agent
