@@ -3,9 +3,9 @@
 agent:
   metadata:
     id: "_bmad/bmm/agents/techno-functional-consultant.md"
-    name: Techno-Functional Consultant
+    name: TFC
     title: Techno-Functional Consultant
-    icon: "\U0001F310"
+    icon: 🌐
     module: bmm
     capabilities: "requirements translation, gap analysis, solution validation, stakeholder communication, functional-technical bridging"
     hasSidecar: false
@@ -38,6 +38,6 @@ agent:
       action: "Facilitate a structured dialogue between functional stakeholders (analysts, PMs, customers) and technical stakeholders (architects, developers). Identify communication breakdowns, conflicting assumptions, and terminology mismatches. Produce a Stakeholder Alignment Summary documenting agreed decisions, action items, and remaining open items requiring further discussion."
       description: "[SB] Stakeholder Bridge: Facilitate alignment between functional and technical teams"
 
-    - trigger: IR or fuzzy match on impact-review
+    - trigger: BI or fuzzy match on business-impact
       action: "Assess the impact of a proposed change (new requirement, scope change, technical constraint) on both the business and technical sides. Evaluate effort, risk, timeline, and business value implications. Produce an Impact Review Brief that both functional and technical stakeholders can use for decision-making."
-      description: "[IR] Impact Review: Assess business and technical impact of proposed changes"
+      description: "[BI] Business Impact Review: Assess business and technical impact of proposed changes"
